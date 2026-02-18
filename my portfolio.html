@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+    <h1>Welcome to My Portfolio</h1>
+    <div>
+    <a href="#about" ><button class="submit">About</button></a>
+    <a href="#skills" ><button class="submit">Skills</button></a>
+    <a href="#projects" ><button class="submit">Projects</button></a>
+    <a href="#contact" ><button class="submit">Contact</button></a>
+    </div>
+    </header>
+
+    <main>
+        <section id="about">
+             <h1>Lokesh Boddeti</h1>
+            <img src="PHOTO.jpg" alt="A photo of me" width="200" height="200" >
+            <p>I am a passionate web developer with a focus on front-end technologies.</p>
+            <p>I am currently pursuing my B. Tech in <em>Avanthi Institute Of Engineering & Technology</em> Makavarapalem.</p>
+            <p>I have learnt Web Development from<br>Senior Faculty.</p>
+            <p>You can <strong>Click here</strong> to checkout what I have learnt in HTML CSS JS.</p>
+        </section>
+
+        <section id="skills">
+            <h1>My Skills</h1>
+            <ul>
+                <li>Python Programming</li>
+                <li>Java programming</li>
+                <li>HTML</li> 
+                <li>CSS</li>
+                <li>JavaScript</li> 
+                <li>React</li>
+                <li>MongoDB</li>
+                <li>MySQL</li>
+                <li>Git</li>
+                <li>GitHub</li>
+                <li>Bootstrap</li>
+            </ul>
+        </section>
+
+        <section id="projects">
+            <h1>My Projects</h1>
+            <table border="1">
+                <tr>
+                    <th>Project</th>
+                    <th>Description</th>
+                </tr>
+                <tr>
+                    <td>Portfolio Website</td>
+                    <td>I have built a Portfolio Website by using HTML,CSS & JavaScript</td>
+                </tr>
+                <tr>
+                    <td>Python Simple Calculator</td>
+                    <td>I have built a simple calculator in the course by Code With Swaroop</td>
+                </tr>
+            </table>
+        </section>
+
+        <section id="contact">
+            <h1>Contact Me</h1>
+            <p>Feel free to get in touch with me using the form below:</p>
+            <form>
+                <div>
+                <label for="name">Name:</label>
+                <input type="text" required>
+                </div>
+                <div>
+                <label for="email">Email:</label>
+                <input type="email" required>
+                </div>
+                <div>
+                <b>Choose your gender:</b>
+                <input type="radio" id="male" value="male">
+                <label for="male">Male</label>
+                <input type="radio" id="female" value="female">
+                <label for="female">Female</label> 
+                </div>
+                <div>
+                <b>Select your interests:</b>
+                <input type="checkbox" id="coding" value="coding">
+                <label for="coding">Coding</label>
+                <input type="checkbox" id="reading" value="reading">
+                <label for="reading">Reading</label>
+                </div>
+                <div>
+                <label for="bio">Bio (up to 200 characters):</label>
+                <input type="text">
+                </div>
+                <button class="button" type="submit">Submit</button>
+            </form>        
+        </section>
+    </main>
+    <a href=""><button class="fixed">Top</button></a>
+    <footer>
+       <p>&copy; 2026 My Portfolio</p>    
+    </footer>
+</body>
+</html>
